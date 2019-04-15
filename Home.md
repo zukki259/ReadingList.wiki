@@ -5,4 +5,4 @@
 # 探す  
 ## Neural Network  
 
-## Convert NL to mathematic expression (due to 4.17)  
+## Convert NL to mathematic expression (till 4.17)  
