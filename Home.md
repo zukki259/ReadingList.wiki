@@ -1,4 +1,4 @@
-# 勉強したいテーマ  
+<!-- # 勉強したいテーマ  
 * ニューラルネットワークの基本  
 * 自然言語を数式or論理式に自動変換  
 
@@ -8,4 +8,5 @@
 ## Convert NL to mathematic expression   
 * 限られた語彙の言語(CNL)を実行可能なコードに変換する話 [link](https://a-lab.slack.com/archives/CBYAD98QY/p1555485484000400)  
 ## NL Regulation  
-*  NSEEN [link](https://arxiv.org/abs/1811.07514)  
+*  NSEEN [link](https://arxiv.org/abs/1811.07514)
+-->  
